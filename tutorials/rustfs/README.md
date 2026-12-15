@@ -107,7 +107,7 @@ docker compose up -d
 
 ### Можно ли загрузить через CLI?
 Конечно можно, но mc, как сервер RustFS, лежит в docker контейнере, потому нам придётся сначала положить наш файл внутрь \
-<img src="img/where-is-settings.png" alt="Как оно на самом деле" width="70%">
+<img src="img/scheme.png" alt="Как оно на самом деле" width="70%">
 
 1. Перемещаем файл внутрь
 ```bash
